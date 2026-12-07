@@ -233,8 +233,12 @@ go.opentelemetry.io/proto/otlp v1.11.1 h1:SCrPqH9NE5CmBrOqpjNCiT0X5mGwMyGERXdogf
 go.opentelemetry.io/proto/otlp v1.11.1/go.mod h1:wq8W4aSf6bOy8RZyESOeQFr9Pu7wydWX/TY4sgvrTPg=
 go.pilab.hu/cloud/pibase/v3 v3.0.122 h1:REa/NhwXgR67Zb/qhNtSRr4mXrK2AZ32qPs2wOQCdkk=
 go.pilab.hu/cloud/pibase/v3 v3.0.122/go.mod h1:jmeHQxFbObZ32DPzb6SFggxF5GtNK6d7Hm2YkP388GU=
+go.pilab.hu/cloud/pibase/v3 v3.0.128 h1:UCFnJSGl48NUGqCRw2VAAjub20NNk/aPyOCl00Fc1VI=
+go.pilab.hu/cloud/pibase/v3 v3.0.128/go.mod h1:ZibtNTaG7Pjp/QogIONvM8aZF1Yi0QWD3zOUYVga9ro=
 go.pilab.hu/cloud/virtpb/v3 v3.0.65 h1:nVqRZ3YTOHs/i+wyXiVISR6vJfc8IoKfCwbb3KLS2ks=
 go.pilab.hu/cloud/virtpb/v3 v3.0.65/go.mod h1:FVBnO1Iz0UYulu6k+GAlmZQT2DFK5DBcuDKGTO3YQI8=
+go.pilab.hu/cloud/virtpb/v3 v3.0.68 h1:Z0SMCkVMkmfA4R/98qfrgOX7BXini2SbcVefr54rqlA=
+go.pilab.hu/cloud/virtpb/v3 v3.0.68/go.mod h1:FVBnO1Iz0UYulu6k+GAlmZQT2DFK5DBcuDKGTO3YQI8=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
 go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=
 go.uber.org/mock v0.6.0 h1:hyF9dfmbgIX5EfOdasqLsWD6xqpNZlXblLB/Dbnwv3Y=

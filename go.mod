@@ -2,7 +2,7 @@ module go.pilab.hu/cloud/agent
 
 go 1.26.10
 
-require go.pilab.hu/cloud/pibase/v3 v3.0.122
+require go.pilab.hu/cloud/pibase/v3 v3.0.128
 
 require (
 	connectrpc.com/connect v1.21.1 // indirect
@@ -90,7 +90,7 @@ require (
 	go.opentelemetry.io/otel/sdk v1.47.0 // indirect
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
 	go.opentelemetry.io/proto/otlp v1.11.1 // indirect
-	go.pilab.hu/cloud/virtpb/v3 v3.0.65 // indirect
+	go.pilab.hu/cloud/virtpb/v3 v3.0.68 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/arch v0.32.0 // indirect
 	golang.org/x/crypto v0.59.0 // indirect
