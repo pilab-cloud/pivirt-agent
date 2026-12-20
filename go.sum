@@ -233,6 +233,8 @@ go.opentelemetry.io/proto/otlp v1.11.1 h1:SCrPqH9NE5CmBrOqpjNCiT0X5mGwMyGERXdogf
 go.opentelemetry.io/proto/otlp v1.11.1/go.mod h1:wq8W4aSf6bOy8RZyESOeQFr9Pu7wydWX/TY4sgvrTPg=
 go.pilab.hu/cloud/pibase/v3 v3.0.145 h1:UFdHF/680anNlT5HX8O8MbAJPGlp4Cebp81Dh9oP9dU=
 go.pilab.hu/cloud/pibase/v3 v3.0.145/go.mod h1:oyn+M5KvLctUzCkdRJRsJrSf34Aj53IizTlxD8lkro0=
+go.pilab.hu/cloud/pibase/v3 v3.0.146 h1:tPLuhn9Z8MSgfFqQPlYIOv0dBfnIETCs3YsD/RwEVcY=
+go.pilab.hu/cloud/pibase/v3 v3.0.146/go.mod h1:WtOJ1fZtPkEGTcr7wtEPslbfK3Y8of2nq8bjNXY6cTQ=
 go.pilab.hu/cloud/virtpb/v3 v3.0.72 h1:i9YjPVMm+cbLgIbesUn01tHUiDAKlmpebmxA9l5x5CU=
 go.pilab.hu/cloud/virtpb/v3 v3.0.72/go.mod h1:FVBnO1Iz0UYulu6k+GAlmZQT2DFK5DBcuDKGTO3YQI8=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
