@@ -2,7 +2,7 @@ module go.pilab.hu/cloud/agent
 
 go 1.26.10
 
-require go.pilab.hu/cloud/pibase/v3 v3.0.145
+require go.pilab.hu/cloud/pibase/v3 v3.0.146
 
 require (
 	connectrpc.com/connect v1.21.1 // indirect
